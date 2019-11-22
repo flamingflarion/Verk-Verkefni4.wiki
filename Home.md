@@ -1,1 +1,1 @@
-[myndband af rgb Virkandi þarft að installa Vídjó]{ https://github.com/flamingflarion/Verk-Verkefni4/blob/master/RGBJ%C3%B3n.mp4 }
+{myndband af rgb Virkandi þarft að installa Vídjó} [https://github.com/flamingflarion/Verk-Verkefni4/blob/master/RGBJ%C3%B3n.mp4 ]
